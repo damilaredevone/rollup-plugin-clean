@@ -47,6 +47,6 @@
     "typescript": "5.7.2"
   },
   "resolutions": {
-    "rollup": "^4.0.0"
+    "rollup": "^5.0.0"
   }
 }
